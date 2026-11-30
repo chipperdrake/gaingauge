@@ -363,3 +363,6 @@ footer p{margin:6px 0;max-width:72ch}
 .closing .btn{margin-top:28px}
 .mega{font-size:clamp(40px,5.3vw,74px)}
 .glp1 h2{font-size:clamp(30px,3.6vw,46px)}
+/* Text pages: same voice as the homepage */
+.doc h1{text-transform:uppercase;font-weight:900}
+body:has(.doc){background:radial-gradient(50% 40% at 85% 0%,rgba(34,195,238,.10),transparent 70%) no-repeat,var(--ink)}
