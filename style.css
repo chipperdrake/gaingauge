@@ -238,3 +238,45 @@ footer p{margin:6px 0;max-width:72ch}
 .setups b{display:block;color:var(--frost);font-weight:700;font-size:17px;margin-bottom:4px}
 @media (max-width:900px){.kinds{grid-template-columns:repeat(2,minmax(0,1fr))}.setups{grid-template-columns:1fr;gap:18px}}
 @media (max-width:420px){.kinds{gap:10px}.kinds li{padding:16px 14px}.kinds b{font-size:18px}.kinds span{font-size:14px}}
+
+/* ---- v4: premium pass (2026-11-30) ---- */
+/* Frosted header that stays with you */
+.site-head{position:sticky;top:0;z-index:20;background:rgba(8,20,31,.72);-webkit-backdrop-filter:saturate(160%) blur(16px);backdrop-filter:saturate(160%) blur(16px);border-bottom:1px solid rgba(29,51,70,.6)}
+.site-head .top{padding:14px 0}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.site-head{background:var(--ink)}}
+
+/* Hero: one entrance moment, and both coach names always visible */
+.hero{background:radial-gradient(48% 60% at 80% 30%,rgba(34,195,238,.12),transparent 70%)}
+@media (min-width:861px){.duo{height:500px}.portrait{width:56%}.p2{top:150px}}
+.portrait{box-shadow:0 40px 80px -40px rgba(0,0,0,.9),0 0 0 1px rgba(234,244,248,.06)}
+@media (prefers-reduced-motion:no-preference){
+  .hero-h1 span,.hero .lede,.hero .cta-row,.hero .first{animation:rise .8s cubic-bezier(.2,.8,.2,1) both}
+  .hero-h1 span:nth-child(2){animation-delay:.08s}.hero .lede{animation-delay:.16s}.hero .cta-row{animation-delay:.24s}.hero .first{animation-delay:.3s}
+  .duo .p1{animation:rise 1s cubic-bezier(.2,.8,.2,1) .2s both}.duo .p2{animation:rise 1s cubic-bezier(.2,.8,.2,1) .35s both}
+}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+
+/* Exercise pictures: proof the library is real */
+.exstrip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:28px}
+.exstrip figure{margin:0;border-radius:16px;overflow:hidden;background:#05090d;border:1px solid var(--rule);position:relative}
+.exstrip img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.exstrip figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 10px;font-size:13px;font-weight:600;color:var(--frost);background:linear-gradient(transparent,rgba(5,9,13,.92))}
+@media (max-width:900px){.exstrip{grid-template-columns:repeat(6,46%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;margin-right:-16px}.exstrip figure{scroll-snap-align:start}}
+
+/* GLP-1 band */
+.glp1{background:linear-gradient(180deg,rgba(16,32,47,.65),transparent)}
+.glp1-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:start}
+.glp1 h2{font-size:clamp(30px,3.8vw,48px)}
+.eyebrow{color:var(--ice);font-weight:700;font-size:15px;margin:0 0 14px}
+.glp1-lede{color:var(--slate);font-size:18px;margin:20px 0 0;max-width:46ch}
+.glp1-list{list-style:none;margin:0;padding:0}
+.glp1-list li{padding:20px 0 20px 34px;border-top:1px solid var(--rule);position:relative}
+.glp1-list li:last-child{border-bottom:1px solid var(--rule)}
+.glp1-list li::before{content:"";position:absolute;left:0;top:27px;width:14px;height:14px;border-radius:50%;background:var(--ice);box-shadow:0 0 0 5px rgba(34,195,238,.16)}
+.glp1-list b{display:block;font-size:19px;font-weight:700}
+.glp1-list span{display:block;color:var(--slate);margin-top:4px}
+@media (max-width:860px){.glp1-grid{grid-template-columns:1fr;gap:28px}}
+
+/* Phone frames: a touch of depth */
+.phone{box-shadow:0 30px 60px -30px rgba(0,0,0,.8),0 0 0 1px rgba(234,244,248,.06),0 0 60px -20px rgba(34,195,238,.25)}
+@media (min-width:861px){.hero.hero-coaches{padding:64px 0 48px}}
