@@ -4,90 +4,96 @@
 <meta name="description" content="Gain Gauge is a workout coach app. It coaches your workouts, tracks your food, and asks how you slept and how you feel, then adjusts today's workout to match. Made by Spud Labs LLC.">
 <meta name="theme-color" content="#08141F">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css?v=20261130a"></head>
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css?v=20261130b"></head>
 <body>
 <header class="site-head"><div class="wrap"><div class="top">
   <a class="brand brand-wm" href="index.html" aria-label="Gain Gauge home"><span class="wordmark-sm"><span class="wm-g" aria-hidden="true"><svg viewBox="0 7.5 101.2 92.5"><defs><linearGradient id="ggh" gradientUnits="userSpaceOnUse" x1="0" y1="7.5" x2="0" y2="100"><stop offset="0" stop-color="#7BE6FF"/><stop offset="1" stop-color="#1590D6"/></linearGradient></defs><path d="M33 39.4 L26.5 20 Q25.5 12.5 33 12.5 H65 Q72.5 12.5 71.5 20 L65 39.4" fill="none" stroke="url(#ggh)" stroke-width="10" stroke-linejoin="round"/><path d="M74.9 50.4 L64.4 39.9 L34.5 39.9 L13.5 60.9 L13.5 70.5 L34.5 91.5 L64.4 91.5 L85.4 70.5 L85.4 65 L53 65" fill="none" stroke="url(#ggh)" stroke-width="17" stroke-miterlimit="6"/></svg></span><span aria-hidden="true">ain Gauge</span></span><small>by Spud Labs</small></a>
   <nav aria-label="Site"><a href="#how">How it works</a><a href="#glp1">GLP-1</a><a href="#coaches">Coaches</a><a href="#faq">FAQ</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
 </div></div></header>
 <main>
-<div class="wrap">
-  <div class="hero hero-coaches">
-    <div>
-      <h1 class="display hero-h1"><span>Your effort, measured.</span> <span>Your plan, adjusted.</span></h1>
-      <p class="lede">Gain Gauge coaches your workouts, tracks your food, and asks how you slept and how you feel, then adjusts today&rsquo;s workout to match.</p>
+<section class="hero2" aria-label="Gain Gauge">
+  <div class="wrap hero2-grid">
+    <div class="hero2-copy">
+      <p class="kicker">AI workout coach for iPhone</p>
+      <h1 class="mega"><span>Train smarter.</span> <span>Recover better.</span> <span class="ice">Fuel right.</span></h1>
+      <p class="lede">Gain Gauge coaches every set, tracks your food and asks how you slept, then adjusts today&rsquo;s workout to match.</p>
       <div class="cta-row">
+        <a class="btn" href="#how">See how it works</a>
         <span class="status">Coming soon on the App Store&reg;</span>
-        <a class="textlink" href="#how">See how it works</a>
       </div>
-      <p class="first">Coming to iPhone&reg; first.</p>
+      <ul class="trust" aria-label="Highlights">
+        <li><b>1,000+</b> exercises</li><li><b>No</b> account</li><li><b>No</b> ads</li>
+      </ul>
     </div>
-    <div class="duo" aria-label="Coaches Everett and Iona">
-      <figure class="portrait p1"><img src="img/coach-everett.jpg" alt="Coach Everett, an AI-generated character" width="640" height="800"><figcaption><b>Everett</b>AI coach</figcaption></figure>
-      <figure class="portrait p2"><img src="img/coach-iona.jpg" alt="Coach Iona, an AI-generated character" width="640" height="800"><figcaption><b>Iona</b>AI coach</figcaption></figure>
+    <div class="hero2-visual" aria-hidden="true">
+      <div class="phone hero-phone"><img src="img/app-train.jpg" alt="" width="750" height="1294"></div>
+      <div class="float coach-chip"><img src="img/coach-everett.jpg" alt="" width="64" height="64"><div><b>Everett</b><span>Two left in the tank. Same weight, next set.</span></div></div>
+      <div class="float pr-chip"><span class="pr-icon">&#9650;</span><div><b>+10 lb</b><span>vs last time</span></div></div>
     </div>
+  </div>
+</section>
+
+<div class="stats" role="list" aria-label="Gain Gauge in numbers">
+  <div class="wrap stats-row">
+    <p role="listitem"><b>1,000+</b><span>exercises</span></p>
+    <p role="listitem"><b>8</b><span>kinds of workout</span></p>
+    <p role="listitem"><b>2</b><span>AI coaches, 4 styles</span></p>
+    <p role="listitem"><b>0</b><span>accounts, servers or ads</span></p>
   </div>
 </div>
 
-<section id="workouts"><div class="wrap">
-  <div class="section-head"><h2 class="display">Every kind of workout.</h2><p>Tell Gain Gauge your goal, your equipment and how much time you have. It builds the session from a library of more than 1,000 exercises.</p></div>
-  <ul class="kinds">
-    <li><b>Strength</b><span>Barbell, dumbbell, cable and machine lifts</span></li>
-    <li><b>Bodyweight</b><span>No equipment, anywhere</span></li>
-    <li><b>Cardio</b><span>Bike, jump rope, runs and low-impact options</span></li>
-    <li><b>Conditioning</b><span>Circuits and intervals</span></li>
-    <li><b>Yoga</b><span>Mat sequences</span></li>
-    <li><b>Pilates</b><span>Mat flows</span></li>
-    <li><b>Mobility</b><span>Loosen up and move better</span></li>
-    <li><b>Core and balance</b><span>Stability and control</span></li>
-  </ul>
-  <div class="exstrip" aria-label="Exercise pictures from the library">
-    <figure><img src="img/ex/barbell_back_squat.webp" alt="Barbell back squat illustration" width="480" height="360" loading="lazy"><figcaption>Barbell back squat</figcaption></figure>
-    <figure><img src="img/ex/dumbbell_bench_press.webp" alt="Dumbbell bench press illustration" width="480" height="360" loading="lazy"><figcaption>Dumbbell bench press</figcaption></figure>
-    <figure><img src="img/ex/lat_pulldown.webp" alt="Lat pulldown illustration" width="480" height="360" loading="lazy"><figcaption>Lat pulldown</figcaption></figure>
-    <figure><img src="img/ex/kettlebell_deadlift.webp" alt="Kettlebell deadlift illustration" width="480" height="360" loading="lazy"><figcaption>Kettlebell deadlift</figcaption></figure>
-    <figure><img src="img/ex/push_up.webp" alt="Push-up illustration" width="480" height="360" loading="lazy"><figcaption>Push-up</figcaption></figure>
-    <figure><img src="img/ex/overhead_dumbbell_press.webp" alt="Overhead press illustration" width="480" height="360" loading="lazy"><figcaption>Overhead press</figcaption></figure>
-  </div>
-  <div class="setups">
-    <p><b>Your setup</b>No equipment, dumbbells and a bench, or a full gym</p>
-    <p><b>Your place</b>At home, at the gym or outside</p>
-    <p><b>Your time</b>Pick how many minutes you have</p>
-  </div>
-</div></section>
+<div class="marquee" aria-label="Pictures from the exercise library">
+  <div class="marquee-track"><figure><img src="img/ex/barbell_back_squat.webp" alt="" width="480" height="360" loading="lazy"><figcaption>Barbell back squat</figcaption></figure><figure><img src="img/ex/dumbbell_bench_press.webp" alt="" width="480" height="360" loading="lazy"><figcaption>Dumbbell bench press</figcaption></figure><figure><img src="img/ex/lat_pulldown.webp" alt="" width="480" height="360" loading="lazy"><figcaption>Lat pulldown</figcaption></figure><figure><img src="img/ex/kettlebell_deadlift.webp" alt="" width="480" height="360" loading="lazy"><figcaption>Kettlebell deadlift</figcaption></figure><figure><img src="img/ex/push_up.webp" alt="" width="480" height="360" loading="lazy"><figcaption>Push-up</figcaption></figure><figure><img src="img/ex/overhead_dumbbell_press.webp" alt="" width="480" height="360" loading="lazy"><figcaption>Overhead press</figcaption></figure><figure><img src="img/ex/goblet_squat.webp" alt="" width="480" height="360" loading="lazy"><figcaption>Goblet squat</figcaption></figure><figure><img src="img/ex/romanian_deadlift.webp" alt="" width="480" height="360" loading="lazy"><figcaption>Romanian deadlift</figcaption></figure><figure><img src="img/ex/plank.webp" alt="" width="480" height="360" loading="lazy"><figcaption>Plank</figcaption></figure><figure><img src="img/ex/seated_cable_row.webp" alt="" width="480" height="360" loading="lazy"><figcaption>Seated cable row</figcaption></figure><figure aria-hidden="true"><img src="img/ex/barbell_back_squat.webp" alt="" width="480" height="360" loading="lazy"><figcaption>Barbell back squat</figcaption></figure><figure aria-hidden="true"><img src="img/ex/dumbbell_bench_press.webp" alt="" width="480" height="360" loading="lazy"><figcaption>Dumbbell bench press</figcaption></figure><figure aria-hidden="true"><img src="img/ex/lat_pulldown.webp" alt="" width="480" height="360" loading="lazy"><figcaption>Lat pulldown</figcaption></figure><figure aria-hidden="true"><img src="img/ex/kettlebell_deadlift.webp" alt="" width="480" height="360" loading="lazy"><figcaption>Kettlebell deadlift</figcaption></figure><figure aria-hidden="true"><img src="img/ex/push_up.webp" alt="" width="480" height="360" loading="lazy"><figcaption>Push-up</figcaption></figure><figure aria-hidden="true"><img src="img/ex/overhead_dumbbell_press.webp" alt="" width="480" height="360" loading="lazy"><figcaption>Overhead press</figcaption></figure><figure aria-hidden="true"><img src="img/ex/goblet_squat.webp" alt="" width="480" height="360" loading="lazy"><figcaption>Goblet squat</figcaption></figure><figure aria-hidden="true"><img src="img/ex/romanian_deadlift.webp" alt="" width="480" height="360" loading="lazy"><figcaption>Romanian deadlift</figcaption></figure><figure aria-hidden="true"><img src="img/ex/plank.webp" alt="" width="480" height="360" loading="lazy"><figcaption>Plank</figcaption></figure><figure aria-hidden="true"><img src="img/ex/seated_cable_row.webp" alt="" width="480" height="360" loading="lazy"><figcaption>Seated cable row</figcaption></figure></div>
+</div>
 
-<section id="how"><div class="wrap how-grid">
+<section id="how" class="feature"><div class="wrap feature-grid">
+  <div class="feature-copy">
+    <p class="kicker">Adapts every set</p>
+    <h2 class="mega-2">Your next set, figured out.</h2>
+    <p>Log the weight and reps with a tap, or say them out loud. Tell your coach how many reps you had left. Your next set comes back heavier, lighter or the same, with the reason, and you approve every change.</p>
+    <ul class="ticks"><li>Reps left in the tank, not guesswork</li><li>Automatic plate math and warm-ups</li><li>New personal bests called out as they happen</li></ul>
+  </div>
   <div class="picker" role="img" aria-label="Reps left picker with 2 selected">
     <p class="picker-q">How many more reps did you have?</p>
     <div class="chips" aria-hidden="true"><span>0</span><span>1</span><span class="on">2</span><span>3</span><span>4</span><span>5+</span></div>
     <div class="caption"><b>2 left in the tank</b><span>Your coach keeps this weight for the next set.</span></div>
   </div>
-  <div>
-    <div class="section-head"><h2 class="display">How it works</h2></div>
-    <ol class="steps steps-stack">
-      <li><h3>Do your set</h3><p>Log the weight and reps with a tap, or just say them out loud.</p></li>
-      <li><h3>Say what was left</h3><p>Zero to five-plus reps left in the tank. An honest guess is all it needs.</p></li>
-      <li><h3>Get your next set</h3><p>Heavier, lighter or the same. Your coach explains why, and you approve every change.</p></li>
-    </ol>
-  </div>
 </div></section>
 
-<section><div class="wrap">
-  <div class="section-head"><h2 class="display">Train. Fuel. Recover.</h2><p>Three parts of getting stronger, together in one app. Your daily check-in shapes the workout your coach gives you.</p></div>
-  <div class="trio">
-    <article><div class="phone"><img src="img/app-train.jpg" alt="Train screen with today's workout picks, time slider and equipment choices" loading="lazy" width="750" height="1294"></div>
-      <h3>Train</h3><p>Pick your time and equipment. Get a workout that fits, with weights that adjust as you go.</p></article>
-    <article><div class="phone"><img src="img/app-fuel.jpg" alt="Add food screen searching for banana with matching foods" loading="lazy" width="750" height="1294"></div>
-      <h3>Fuel</h3><p>Search thousands of everyday foods from USDA data and log meals in seconds.</p></article>
-    <article><div class="phone"><img src="img/app-recover.jpg" alt="Recover check-in with sleep hours and readiness, soreness and fatigue ratings" loading="lazy" width="750" height="1294"></div>
-      <h3>Recover</h3><p>Rate sleep, soreness and energy. A rough night means today's workout eases off.</p></article>
+<section class="feature"><div class="wrap feature-grid flip">
+  <div class="feature-copy">
+    <p class="kicker">Train</p>
+    <h2 class="mega-2">A workout that fits today.</h2>
+    <p>Pick your time and your equipment: a full gym, dumbbells at home or nothing at all. Gain Gauge builds the session and adjusts the weights as you go.</p>
+    <ul class="ticks"><li>Built around your time and equipment</li><li>Swap a machine that&rsquo;s taken in one tap</li><li>Every set saved, so you always know what you did last time</li></ul>
   </div>
+  <div class="phone feature-phone"><img src="img/app-train.jpg" alt="Train screen with today's workout picks, time slider and equipment choices" loading="lazy" width="750" height="1294"></div>
+</div></section>
+
+<section class="feature"><div class="wrap feature-grid">
+  <div class="feature-copy">
+    <p class="kicker">Fuel</p>
+    <h2 class="mega-2">Log a meal in seconds.</h2>
+    <p>Search thousands of everyday foods from USDA data, tap a recent food to log it again, and see your protein, carbs and fat for the day.</p>
+    <ul class="ticks"><li>One-tap repeats of the foods you eat most</li><li>Optional protein goal</li><li>Barcode scanning with Pro</li></ul>
+  </div>
+  <div class="phone feature-phone"><img src="img/app-fuel.jpg" alt="Add food screen searching for banana with matching foods" loading="lazy" width="750" height="1294"></div>
+</div></section>
+
+<section class="feature"><div class="wrap feature-grid flip">
+  <div class="feature-copy">
+    <p class="kicker">Recover</p>
+    <h2 class="mega-2">Rough night? Your workout eases off.</h2>
+    <p>A ten-second check-in on sleep, soreness and energy. Your coach trims today&rsquo;s volume when you&rsquo;re run down, never the weights, and tells you why.</p>
+    <ul class="ticks"><li>Daily readiness in one tap per question</li><li>A weekly recap from your coach</li><li>The full plan is always one tap away</li></ul>
+  </div>
+  <div class="phone feature-phone"><img src="img/app-recover.jpg" alt="Recover check-in with sleep hours and readiness, soreness and fatigue ratings" loading="lazy" width="750" height="1294"></div>
 </div></section>
 
 <section id="glp1" class="glp1"><div class="wrap glp1-grid">
   <div>
-    <p class="eyebrow">GLP-1 Support</p>
-    <h2 class="display">Losing weight on a GLP-1 medicine? Train to keep your muscle.</h2>
+    <p class="kicker">GLP-1 support</p>
+    <h2 class="display">On a GLP-1 medicine? Train to keep your muscle.</h2>
     <p class="glp1-lede">Published guidance for people using GLP-1 medicines recommends full-body strength training at least twice a week, plus enough protein. Gain Gauge builds both into your week.</p>
     <p class="note">General wellness information, not medical advice. Follow your care team&rsquo;s guidance on exercise and nutrition.</p>
   </div>
@@ -114,6 +120,25 @@
     <div><dt>Chill</dt><dd>Laid back and encouraging. No pressure.</dd></div>
   </dl>
   <p class="note">Everett and Iona are AI-generated characters. They speak with voices built into your iPhone, so nothing is recorded or sent anywhere.</p>
+</div></section>
+
+<section id="workouts"><div class="wrap">
+  <div class="section-head"><h2 class="display">Every kind of workout.</h2><p>Tell Gain Gauge your goal, your equipment and how much time you have. It builds the session from a library of more than 1,000 exercises.</p></div>
+  <ul class="kinds">
+    <li><b>Strength</b><span>Barbell, dumbbell, cable and machine lifts</span></li>
+    <li><b>Bodyweight</b><span>No equipment, anywhere</span></li>
+    <li><b>Cardio</b><span>Bike, jump rope, runs and low-impact options</span></li>
+    <li><b>Conditioning</b><span>Circuits and intervals</span></li>
+    <li><b>Yoga</b><span>Mat sequences</span></li>
+    <li><b>Pilates</b><span>Mat flows</span></li>
+    <li><b>Mobility</b><span>Loosen up and move better</span></li>
+    <li><b>Core and balance</b><span>Stability and control</span></li>
+  </ul>
+  <div class="setups">
+    <p><b>Your setup</b>No equipment, dumbbells and a bench, or a full gym</p>
+    <p><b>Your place</b>At home, at the gym or outside</p>
+    <p><b>Your time</b>Pick how many minutes you have</p>
+  </div>
 </div></section>
 
 <section><div class="wrap">
@@ -147,11 +172,11 @@
   </div>
 </div></section>
 
-
 <section class="closing"><div class="wrap">
   <p class="wordmark" role="img" aria-label="Gain Gauge"><span class="wm-g" aria-hidden="true"><svg viewBox="0 7.5 101.2 92.5"><defs><linearGradient id="gga" gradientUnits="userSpaceOnUse" x1="0" y1="7.5" x2="0" y2="100"><stop offset="0" stop-color="#7BE6FF"/><stop offset="1" stop-color="#1590D6"/></linearGradient></defs><path d="M33 39.4 L26.5 20 Q25.5 12.5 33 12.5 H65 Q72.5 12.5 71.5 20 L65 39.4" fill="none" stroke="url(#gga)" stroke-width="10" stroke-linejoin="round"/><path d="M74.9 50.4 L64.4 39.9 L34.5 39.9 L13.5 60.9 L13.5 70.5 L34.5 91.5 L64.4 91.5 L85.4 70.5 L85.4 65 L53 65" fill="none" stroke="url(#gga)" stroke-width="17" stroke-miterlimit="6"/></svg></span><span aria-hidden="true">ain Gauge</span></p>
   <h2 class="display closing-line">Your next set is waiting.</h2>
   <p>Gain Gauge is coming soon on the App Store. Questions in the meantime? <a href="mailto:hello@getspudlabs.com">hello@getspudlabs.com</a></p>
+  <a class="btn" href="mailto:hello@getspudlabs.com?subject=Tell%20me%20when%20Gain%20Gauge%20launches">Email me at launch</a>
 </div></section>
 </main>
 <footer><div class="wrap">
