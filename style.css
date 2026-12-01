@@ -434,3 +434,21 @@ a,summary,button{-webkit-tap-highlight-color:rgba(34,195,238,.18)}
   .pr-chip{right:-22px;top:44px}
 }
 @media (max-width:420px){.coach-chip{left:-14px}.pr-chip{right:-14px}}
+/* coach-lines carousel: real lines from the app, plus a feature strip moving the other way */
+.coachline{padding:30px 0 34px;display:grid;gap:16px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.cl-row{overflow:hidden}
+.cl-track{display:flex;gap:14px;width:max-content;margin:0;padding:0;list-style:none}
+.said{margin:0;flex:none;width:330px;display:flex;gap:14px;align-items:flex-start;background:linear-gradient(180deg,#112334,#0C1B28);border:1px solid var(--rule);border-radius:20px;padding:16px 18px 16px 16px}
+.said img{width:44px;height:44px;border-radius:50%;object-fit:cover;object-position:50% 22%;border:2px solid var(--ice);flex:none}
+.said b{display:block;font-size:14px;font-weight:800;color:var(--ice);margin-bottom:3px}
+.said q{display:block;quotes:none;font-size:16px;line-height:1.45;color:var(--frost)}
+.cl-chips li{flex:none;display:flex;align-items:center;gap:10px;padding:10px 18px;border:1px solid var(--rule);border-radius:999px;font-size:15px;font-weight:600;color:var(--frost);background:rgba(16,32,47,.6);white-space:nowrap}
+.cl-chips li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ice);box-shadow:0 0 0 4px rgba(34,195,238,.16)}
+@media (prefers-reduced-motion:no-preference){
+  .cl-row .cl-track{animation:slide 70s linear infinite}
+  .cl-rev .cl-track{animation:slide 55s linear infinite reverse}
+  .coachline:hover .cl-track{animation-play-state:paused}
+}
+@media (prefers-reduced-motion:reduce){.cl-row{overflow-x:auto}}
+@media (max-width:600px){.said{width:280px;padding:14px}.said q{font-size:15px}.cl-chips li{font-size:14px;padding:9px 15px}}
+.cl-track{align-items:flex-start}
