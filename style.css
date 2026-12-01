@@ -469,3 +469,10 @@ a,summary,button{-webkit-tap-highlight-color:rgba(34,195,238,.18)}
 .live .pips i.on{background:var(--ice)}
 @media (max-width:600px){.live{padding:52px 0 56px}.live blockquote{min-height:3.3em;max-width:16ch}}
 @media (prefers-reduced-motion:reduce){.live .caret{display:none}}
+/* live coach v2: whole line laid out first, words fade in without moving */
+.live blockquote{transition:opacity .35s ease}
+.live blockquote .w{display:inline-block;opacity:0;transform:translateY(.18em);filter:blur(6px);transition:opacity .5s ease,transform .5s cubic-bezier(.2,.8,.2,1),filter .5s ease}
+.live blockquote.in .w{opacity:1;transform:none;filter:none}
+.live .caret{display:none}
+.live .who img,.live .who b,.live .who small{transition:opacity .3s}
+@media (prefers-reduced-motion:reduce){.live blockquote .w{opacity:1;transform:none;filter:none;transition:none}}
