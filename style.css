@@ -366,3 +366,46 @@ footer p{margin:6px 0;max-width:72ch}
 /* Text pages: same voice as the homepage */
 .doc h1{text-transform:uppercase;font-weight:900}
 body:has(.doc){background:radial-gradient(50% 40% at 85% 0%,rgba(34,195,238,.10),transparent 70%) no-repeat,var(--ink)}
+
+/* ---- v6: one type scale (2026-11-30). Every section heading shares one size; body copy uses three sizes. ---- */
+:root{--slate:#9DB1C1;--h2:clamp(34px,4.4vw,58px);--lead:18px;--body:17px;--small:15px;--fine:13.5px}
+body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+h1,h2,h3,summary,dt{text-wrap:balance}
+p,dd,li,blockquote{text-wrap:pretty}
+h3{line-height:1.12}
+/* section headings */
+.mega-2,.section-head h2,.glp1 h2,.privacy-block h2,.display:not(.closing-line){font-size:var(--h2);font-weight:900;line-height:.95;letter-spacing:-.02em;text-transform:uppercase}
+.closing .closing-line{font-size:clamp(24px,2.6vw,34px);text-transform:none;letter-spacing:-.01em;line-height:1.15}
+.closing .wordmark{font-size:clamp(44px,9vw,96px)}
+/* lead paragraphs under headings */
+.section-head p,.feature-copy p,.glp1-lede,.privacy-block p,.closing p{font-size:var(--lead);line-height:1.6;color:var(--slate)}
+/* supporting text */
+.features dd,.glp1-list span,.faq details p,.setups p{font-size:var(--body);line-height:1.6}
+.kinds span,.styles dd,.stats span,.trust,.status{font-size:var(--small)}
+.note,footer,footer p{font-size:var(--fine);line-height:1.6}
+/* sub-headings inside sections */
+.features dt,.glp1-list b,.faq summary{font-size:19px;line-height:1.35}
+.styles dt,.setups b{font-size:18px}
+.section-head{margin-bottom:40px}
+.section-head p{margin-top:18px}
+footer nav{gap:10px 24px}
+footer nav a{display:inline-flex;align-items:center;min-height:36px}
+@media (max-width:600px){
+  :root{--lead:17px;--body:16px;--small:14.5px}
+  .top nav{gap:16px;font-size:14px}
+  .hero2 .lede{font-size:18.5px}
+  .features dt,.glp1-list b,.faq summary{font-size:18px}
+  section{padding:68px 0}
+}
+/* two heading tiers: full-width section heads, and heads that share the row with a phone or list */
+:root{--h2:clamp(34px,4.2vw,54px);--h2-split:clamp(32px,3.3vw,46px)}
+.feature-copy .mega-2,.glp1 h2,.privacy-block h2{font-size:var(--h2-split)}
+@media (max-width:860px){.feature-copy .mega-2,.glp1 h2,.privacy-block h2{font-size:var(--h2)}}
+.mega,.mega-2,.display{word-spacing:.08em}
+.nb{white-space:nowrap}
+footer nav{row-gap:2px}
+@media (max-width:420px){
+  .wordmark-sm{font-size:21px}
+  .top nav{gap:14px;font-size:13.5px}
+  .top nav a[href*="glp"],.top nav a[href="#glp1"]{display:none}
+}
