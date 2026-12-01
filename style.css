@@ -480,3 +480,6 @@ a,summary,button{-webkit-tap-highlight-color:rgba(34,195,238,.18)}
 .live .caret{display:none}
 .live .who img,.live .who b,.live .who small{transition:opacity .3s}
 @media (prefers-reduced-motion:reduce){.live blockquote .w{opacity:1;transform:none;filter:none;transition:none}}
+/* slower, calmer pacing */
+.live blockquote{transition:opacity .6s ease}
+.live blockquote .w{transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1),filter .9s ease}
