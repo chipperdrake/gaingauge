@@ -409,3 +409,7 @@ footer nav{row-gap:2px}
   .top nav{gap:14px;font-size:13.5px}
   .top nav a[href*="glp"],.top nav a[href="#glp1"]{display:none}
 }
+/* launch day: official Apple badge, untouched artwork, clear space = 1/4 of its height */
+.appstore{display:inline-block;padding:12px;margin:-12px 0}
+.appstore img{display:block;height:50px;width:auto}
+.closing .appstore{margin-top:8px}
